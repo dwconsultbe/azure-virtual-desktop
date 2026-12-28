@@ -9,6 +9,7 @@ This repository is for AVD administrators and engineers. Each folder holds a pro
 | Project | What it does | Start here |
 | --- | --- | --- |
 | [AVD monitoring baseline](monitoring/monitoring-baseline/) | Alert rules for host pools, session hosts, FSLogix, scaling plans, Azure Files, Azure NetApp Files and Service Health, deployed with Bicep. Based on Microsoft's Azure Monitor Baseline Alerts (AMBA). | [README](monitoring/monitoring-baseline/README.md) |
+| [Admin access on Entra joined session hosts](identity/admin-access/) | Just-in-time local admin rights through PIM for Groups and an Intune Remediation, and Bastion with Entra ID on host pools with a session host configuration. | [README](identity/admin-access/README.md) |
 
 More background is on the [DWCONSULT blog](https://dwconsult.tech/).
 
