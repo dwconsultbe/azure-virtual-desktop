@@ -10,7 +10,7 @@
 3. Run Device-Sync after the Entra join with an Intune platform script.
 4. Prepare the hosts for Bastion: the `AADLoginForWindows` extension and RBAC roles.
 
-Background and screenshots are in the blog post [Admin access on Entra joined AVD session hosts with a session host configuration](https://dwconsult.tech/avd-entra-admin-access/).
+Background and screenshots are in the blog post [Admin access on automated AVD host pools: why RBAC fails and what works](https://dwconsult.tech/2026/12/28/avd-session-host-configuration-admin-access/).
 
 ## Why this is needed
 
